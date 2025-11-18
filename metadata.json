@@ -1,0 +1,5 @@
+{
+  "name": "UGC AI Affiliate Video Generator",
+  "description": "Generate viral UGC affiliate video scripts and scenes using Gemini 2.5 Flash, Imagen 4, and Veo 3.1.",
+  "requestFramePermissions": []
+}
